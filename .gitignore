@@ -1,0 +1,67 @@
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+.terraform.lock.hcl
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Terraform backend config (contains bucket names)
+code/configs/backend.hcl
+
+# AWS credentials and configs
+.aws/
+*.pem
+*.key
+*.crt
+credentials
+config
+
+# Kubernetes
+kubeconfig*
+*.kubeconfig
+.kube/
+
+# Environment variables and secrets
+.env
+.env.*
+*.secret
+secrets/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+
+# Node
+node_modules/
+package-lock.json
+
+# Temporary files
+tmp/
+temp/
+*.tmp

@@ -1,0 +1,5 @@
+bucket         = "your-terraform-state-bucket"
+key            = "financial-services-eks-platform/terraform.tfstate"
+region         = "ap-southeast-1"
+dynamodb_table = "terraform-state-locks"
+encrypt        = true
